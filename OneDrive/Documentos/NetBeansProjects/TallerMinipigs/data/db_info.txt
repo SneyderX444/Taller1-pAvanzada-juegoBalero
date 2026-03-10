@@ -1,0 +1,17 @@
+INFORMACIÓN DE LA BASE DE DATOS - Sistema Minipigs
+====================================================
+Motor:      MySQL 8.x
+Host:       localhost
+Puerto:     3306
+BD:         minipigs_db
+Usuario:    root
+Password:   root
+Driver JAR: lib/mysql-connector-j-8.x.x.jar
+
+PASOS:
+1. Instalar MySQL 8.x
+2. Ejecutar data/db_script.sql
+3. Copiar mysql-connector-j-8.x.x.jar en lib/
+4. Ajustar credenciales en ConexionBD.java si difieren
+5. Abrir en NetBeans como "Java Ant Project" (no Maven)
+6. Ejecutar con F6

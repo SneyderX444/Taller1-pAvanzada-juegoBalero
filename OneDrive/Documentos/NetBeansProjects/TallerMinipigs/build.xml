@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- IMPORTANTE: Proyecto Java Ant (NO Maven) para NetBeans -->
+<project name="TallerMinipigs" default="run" basedir=".">
+    <description>Sistema de Gestión de Minipigs - Programación Avanzada UDFJC</description>
+
+    <!-- Importa las tareas de NetBeans si está disponible; sino usa las propias -->
+    <import file="nbproject/build-impl.xml" optional="true"/>
+
+    <!-- ==================== PROPIEDADES ==================== -->
+    <property name="src.dir"     value="src"/>
+    <property name="build.dir"   value="build/classes"/>
+    <property name="lib.dir"     value="lib"/>
+    <property name="dist.dir"    value="dist"/>
+    <property name="doc.dir"     value="dist/javadoc"/>
+    <property name="main.class"  value="co.edu.udistrital.minipig.launcher.Launcher"/>
+
+    <!-- Classpath: todos los JARs en lib/ -->
+    <path id="classpath.ref">
+        <fileset dir="${lib.dir}">
+            <include name="*.jar"/>
+        </fileset>
+    </path>
+
+    <!-- ==================== TARGETS ==================== -->
+
+    <target name="-pre-init">
+        <mkdir dir="${lib.dir}"/>
+    </target>
+
+    <target name="compile" depends="-pre-init" description="Compila el código fuente">
+        <mkdir dir="${build.dir}"/>
+        <javac srcdir="${src.dir}"
+               destdir="${build.dir}"
+               classpathref="classpath.ref"
+               includeantruntime="false"
+               encoding="UTF-8"
+               source="11" target="11"
+               debug="true"/>
+    </target>
+
+    <target name="run" depends="compile" description="Ejecuta la aplicación">
+        <java classname="${main.class}" fork="true">
+            <classpath>
+                <pathelement location="${build.dir}"/>
+                <path refid="classpath.ref"/>
+            </classpath>
+        </java>
+    </target>
+
+    <target name="javadoc" description="Genera JavaDoc">
+        <mkdir dir="${doc.dir}"/>
+        <javadoc sourcepath="${src.dir}"
+                 destdir="${doc.dir}"
+                 classpathref="classpath.ref"
+                 encoding="UTF-8"
+                 windowtitle="Sistema Minipigs - Programación Avanzada UDFJC"
+                 author="true" version="true" use="true">
+            <packageset dir="${src.dir}">
+                <include name="co/edu/udistrital/minipig/**"/>
+            </packageset>
+        </javadoc>
+    </target>
+
+    <target name="jar" depends="compile" description="Crea el JAR ejecutable">
+        <mkdir dir="dist"/>
+        <jar destfile="dist/TallerMinipigs.jar" basedir="${build.dir}">
+            <manifest>
+                <attribute name="Main-Class" value="${main.class}"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="clean" description="Elimina archivos compilados">
+        <delete dir="build"/>
+        <delete dir="dist"/>
+    </target>
+
+</project>
