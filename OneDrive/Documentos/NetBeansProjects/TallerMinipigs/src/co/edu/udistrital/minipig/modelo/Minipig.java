@@ -1,5 +1,4 @@
-package co.edu.udistrital.minipig.model;
-
+package co.edu.udistrital.minipig.modelo;
 /**
  * Minipig - Entidad del dominio que representa un cerdo doméstico tipo minipig.
  *

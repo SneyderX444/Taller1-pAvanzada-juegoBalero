@@ -1,8 +1,9 @@
-package co.edu.udistrital.minipig.controller;
+package co.edu.udistrital.minipig.controlador;
 
-import co.edu.udistrital.minipig.model.Minipig;
-import co.edu.udistrital.minipig.model.dao.IMinipigDAO;
-import co.edu.udistrital.minipig.model.dao.MinipigDAO;
+import co.edu.udistrital.minipig.modelo.Minipig;
+import co.edu.udistrital.minipig.modelo.dao.IMinipigDAO;
+import co.edu.udistrital.minipig.modelo.dao.MinipigDAO;
+
 
 import java.io.IOException;
 import java.sql.SQLException;

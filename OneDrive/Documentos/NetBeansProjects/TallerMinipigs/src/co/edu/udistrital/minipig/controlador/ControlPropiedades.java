@@ -1,4 +1,4 @@
-package co.edu.udistrital.minipig.controller;
+package co.edu.udistrital.minipig.controlador;
 
 import java.io.FileInputStream;
 import java.io.IOException;

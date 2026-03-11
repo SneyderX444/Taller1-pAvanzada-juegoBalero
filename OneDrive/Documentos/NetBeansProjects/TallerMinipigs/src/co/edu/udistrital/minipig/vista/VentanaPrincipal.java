@@ -1,7 +1,7 @@
-package co.edu.udistrital.minipig.view;
+package co.edu.udistrital.minipig.vista;
 
-import co.edu.udistrital.minipig.model.enums.Genero;
-import co.edu.udistrital.minipig.model.enums.Raza;
+import co.edu.udistrital.minipig.modelo.enums.Genero;
+import co.edu.udistrital.minipig.modelo.enums.Raza;
 import javax.swing.*;
 import javax.swing.filechooser.FileNameExtensionFilter;
 import javax.swing.border.EmptyBorder;

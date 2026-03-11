@@ -1,6 +1,7 @@
-package co.edu.udistrital.minipig.launcher;
+package co.edu.udistrital.minipig.modelo;
 
-import co.edu.udistrital.minipig.controller.ControlVentana;
+import co.edu.udistrital.minipig.controlador.ControlVentana;
+
 import javax.swing.SwingUtilities;
 
 /**

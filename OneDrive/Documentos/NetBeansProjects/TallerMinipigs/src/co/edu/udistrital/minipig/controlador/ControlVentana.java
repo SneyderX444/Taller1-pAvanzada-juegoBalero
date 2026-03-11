@@ -1,11 +1,12 @@
-package co.edu.udistrital.minipig.controller;
+package co.edu.udistrital.minipig.controlador;
 
-import co.edu.udistrital.minipig.model.Minipig;
-import co.edu.udistrital.minipig.model.enums.Raza;
-import co.edu.udistrital.minipig.model.dao.ConexionBD;
-import co.edu.udistrital.minipig.view.VentanaPrincipal;
 
+import co.edu.udistrital.minipig.modelo.Minipig;
+import co.edu.udistrital.minipig.modelo.dao.ConexionBD;
+import co.edu.udistrital.minipig.modelo.enums.Raza;
+import co.edu.udistrital.minipig.vista.VentanaPrincipal;
 import javax.swing.*;
+
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 import java.awt.event.WindowAdapter;

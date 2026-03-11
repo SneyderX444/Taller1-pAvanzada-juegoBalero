@@ -1,4 +1,6 @@
-package co.edu.udistrital.minipig.model.enums;
+package co.edu.udistrital.minipig.modelo.enums;
+
+
 
 /**
  * Genero - Enumeración de géneros válidos para un minipig.

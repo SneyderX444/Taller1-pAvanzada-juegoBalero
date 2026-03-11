@@ -1,4 +1,5 @@
-package co.edu.udistrital.minipig.model.enums;
+package co.edu.udistrital.minipig.modelo.enums;
+
 
 /**
  * Raza - Enumeración de razas de minipig reconocidas.

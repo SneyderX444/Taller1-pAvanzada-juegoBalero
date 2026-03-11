@@ -1,4 +1,4 @@
-package co.edu.udistrital.minipig.model.dao;
+package co.edu.udistrital.minipig.modelo.dao;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

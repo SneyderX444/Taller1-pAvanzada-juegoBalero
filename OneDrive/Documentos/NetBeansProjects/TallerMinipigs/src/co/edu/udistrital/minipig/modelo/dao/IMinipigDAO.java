@@ -1,6 +1,6 @@
-package co.edu.udistrital.minipig.model.dao;
+package co.edu.udistrital.minipig.modelo.dao;
 
-import co.edu.udistrital.minipig.model.Minipig;
+import co.edu.udistrital.minipig.modelo.Minipig;
 import java.sql.SQLException;
 import java.util.List;
 
